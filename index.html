@@ -151,6 +151,20 @@
       background: #00556a;
     }
 
+    .secondary-link {
+      display: inline-flex;
+      margin-top: 10px;
+      margin-right: 12px;
+      color: var(--accent);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .secondary-link:focus,
+    .secondary-link:hover {
+      text-decoration: underline;
+    }
+
     .status {
       display: inline-flex;
       margin-top: 4px;
@@ -170,6 +184,23 @@
 
     li + li {
       margin-top: 8px;
+    }
+
+    pre {
+      overflow-x: auto;
+      margin: 14px 0 0;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--soft);
+      color: #24323a;
+      font-size: 0.86rem;
+      line-height: 1.45;
+      white-space: pre;
+    }
+
+    code {
+      font-family: "DejaVu Sans Mono", "SFMono-Regular", Consolas, monospace;
     }
 
     footer {
@@ -207,7 +238,8 @@
       </p>
       <div class="meta" aria-label="Publication metadata">
         <span>Author: Punpiti Piamsa-nga</span>
-        <span>Edition: July 2026</span>
+        <span>Version: 2026.07</span>
+        <span>Edition: July 2026 monthly public snapshot</span>
         <span>Format: A4 PDF</span>
       </div>
     </header>
@@ -217,15 +249,51 @@
       <div class="downloads">
         <article class="download-item">
           <h3>English handout</h3>
-          <p>Public PDF edition, 25 A4 pages.</p>
+          <p>Public PDF edition, 26 A4 pages.</p>
           <a class="button" href="assets/research-methodology-handout-en.pdf">Download PDF</a>
+          <div>
+            <a class="secondary-link" href="assets/research-methodology-handout-en.md">Markdown file</a>
+            <a class="secondary-link" href="assets/versions/2026-07/research-methodology-handout-en-v2026-07.pdf">Versioned PDF</a>
+          </div>
         </article>
         <article class="download-item">
           <h3>เอกสารภาษาไทย</h3>
-          <p>ฉบับเผยแพร่สาธารณะ 25 หน้า A4</p>
+          <p>ฉบับเผยแพร่สาธารณะ 26 หน้า A4 ฉบับแปล/ปรับเพื่อใช้ในชั้นเรียน</p>
           <a class="button" href="assets/research-methodology-handout-th.pdf" lang="th">ดาวน์โหลด PDF</a>
+          <div>
+            <a class="secondary-link" href="assets/research-methodology-handout-th.md">Markdown file</a>
+            <a class="secondary-link" href="assets/versions/2026-07/research-methodology-handout-th-v2026-07.pdf">Versioned PDF</a>
+          </div>
         </article>
       </div>
+    </section>
+
+    <section aria-labelledby="source-version">
+      <h2 id="source-version">PDF Source Page and Versioning</h2>
+      <ul>
+        <li>PDF source page: <a href="https://punpiti.github.io/ai-assisted-thesis-review-handout/">https://punpiti.github.io/ai-assisted-thesis-review-handout/</a>.</li>
+        <li>Current public version: <strong>2026.07</strong>, July 2026 monthly snapshot.</li>
+        <li>Versioned archive: <a href="assets/versions/2026-07/">assets/versions/2026-07/</a>.</li>
+        <li>Latest Markdown files are published beside the PDFs so later teaching edits can be compared against the monthly snapshot.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="citation">
+      <h2 id="citation">BibTeX</h2>
+      <p>
+        BibTeX is provided for people who want a ready-made reference entry.
+      </p>
+      <a class="button" href="assets/research-methodology-handout.bib">Download BibTeX</a>
+      <pre><code>@misc{piamsanga2026researchmethodologyhandout,
+  author       = {Piamsa-nga, Punpiti},
+  title        = {Research Methodology Handout for AI-Assisted Thesis Review},
+  year         = {2026},
+  month        = jul,
+  version      = {2026.07},
+  howpublished = {Public teaching handout},
+  url          = {https://punpiti.github.io/ai-assisted-thesis-review-handout/},
+  note         = {Public teaching handout.}
+}</code></pre>
     </section>
 
     <section aria-labelledby="scope">
@@ -242,7 +310,7 @@
       <ul>
         <li>Designed for classroom teaching, thesis-advising discussion, and student self-review.</li>
         <li>Not a replacement for advisor judgment, committee review, or institutional thesis requirements.</li>
-        <li>Please cite the author and this page when reusing or sharing the handout.</li>
+        <li>BibTeX is available for readers who want a reference entry.</li>
       </ul>
     </section>
 
